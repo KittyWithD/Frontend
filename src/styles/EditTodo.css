@@ -1,0 +1,190 @@
+.edit-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.edit-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 2px solid #f0f0f0;
+  margin-bottom: 30px;
+}
+
+.back-button {
+  padding: 10px 20px;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.back-button:hover {
+  background: #5a6268;
+}
+
+.save-button {
+  padding: 10px 30px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.save-button:hover:not(:disabled) {
+  background: #5a67d8;
+}
+
+.save-button:disabled {
+  background: #a0aec0;
+  cursor: not-allowed;
+}
+
+.edit-header h2 {
+  color: #333;
+  margin: 0;
+}
+
+.edit-form {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #495057;
+}
+
+.text-input {
+  width: 100%;
+  padding: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+  transition: all 0.3s;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.text-input.error {
+  border-color: #dc3545;
+}
+
+.error-message {
+  color: #dc3545;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.char-counter {
+  text-align: right;
+  font-size: 12px;
+  color: #6c757d;
+  margin-top: 5px;
+}
+
+.action-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.secondary-btn {
+  padding: 15px;
+  background: white;
+  color: #6c757d;
+  border: 2px solid #6c757d;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+
+.secondary-btn:hover {
+  background: #6c757d;
+  color: white;
+}
+
+.danger-zone {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #f0f0f0;
+}
+
+.danger-btn {
+  padding: 12px 20px;
+  background: white;
+  color: #dc3545;
+  border: 2px solid #dc3545;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+  width: 100%;
+}
+
+.danger-btn:hover {
+  background: #dc3545;
+  color: white;
+}
+
+.todo-text-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.todo-text-link:hover .todo-text {
+  color: #667eea;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .edit-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .back-button, .save-button {
+    width: 100%;
+  }
+
+  .todo-info {
+    grid-template-columns: 1fr;
+  }
+
+  .priority-buttons {
+    flex-direction: column;
+  }
+
+  .preview-meta {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
